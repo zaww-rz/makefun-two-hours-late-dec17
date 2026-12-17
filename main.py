@@ -1,4 +1,4 @@
-"""Write the two-hours-late entry to /output/entry.txt (fallback: output/)."""
+"""Write the two-hours-late entry to /output/entry.txt (fallback: output/, final)."""
 
 from pathlib import Path
 
